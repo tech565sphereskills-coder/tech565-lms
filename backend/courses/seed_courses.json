@@ -1,0 +1,3344 @@
+[
+  {
+    "id": "course-1",
+    "slug": "python",
+    "title": "Python",
+    "category": "Programming Languages",
+    "level": "Beginner",
+    "duration": "8 Weeks",
+    "price": "₦200,000",
+    "short_description": "Master Python syntax, data structures, OOP, automation, and problem-solving through real projects.",
+    "overview": "Master Python syntax, data structures, OOP, automation, and problem-solving through real projects. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/python.svg",
+    "topics": [
+      "Variables & Control Flow",
+      "Functions & Modules",
+      "OOP & Error Handling",
+      "File I/O & Automation"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Python Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Python & Core Architecture",
+          "Variables & Control Flow",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Functions & Modules",
+          "OOP & Error Handling",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "File I/O & Automation",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Python Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Engr. Daniel Okafor",
+    "instructor_title": "Senior Python & Systems Architect",
+    "total_lessons": 12,
+    "is_programming": true,
+    "default_language": "python"
+  },
+  {
+    "id": "course-2",
+    "slug": "java",
+    "title": "Java",
+    "category": "Programming Languages",
+    "level": "Beginner",
+    "duration": "10 Weeks",
+    "price": "₦300,000",
+    "short_description": "Build enterprise-ready applications using Java, OOP principles, collections, and multithreading.",
+    "overview": "Build enterprise-ready applications using Java, OOP principles, collections, and multithreading. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/java.svg",
+    "topics": [
+      "JVM & Core Syntax",
+      "Classes & Inheritance",
+      "Collections Framework",
+      "Streams & Concurrency"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Java Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Java & Core Architecture",
+          "JVM & Core Syntax",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Classes & Inheritance",
+          "Collections Framework",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Streams & Concurrency",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Java Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Chidi Nwosu",
+    "instructor_title": "Enterprise Java Engineer",
+    "total_lessons": 14,
+    "is_programming": true,
+    "default_language": "java"
+  },
+  {
+    "id": "course-3",
+    "slug": "javascript",
+    "title": "JavaScript",
+    "category": "Programming Languages",
+    "level": "Beginner",
+    "duration": "8 Weeks",
+    "price": "₦200,000",
+    "short_description": "Learn modern ES6+ JavaScript, DOM manipulation, asynchronous programming, and browser APIs.",
+    "overview": "Learn modern ES6+ JavaScript, DOM manipulation, asynchronous programming, and browser APIs. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/javascript.svg",
+    "topics": [
+      "ES6+ Foundations",
+      "DOM & Events",
+      "Promises & Async/Await",
+      "Closures & Modules"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: JavaScript Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to JavaScript & Core Architecture",
+          "ES6+ Foundations",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "DOM & Events",
+          "Promises & Async/Await",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Closures & Modules",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End JavaScript Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Amina Yusuf",
+    "instructor_title": "Principal Frontend Engineer",
+    "total_lessons": 16,
+    "is_programming": true,
+    "default_language": "javascript"
+  },
+  {
+    "id": "course-4",
+    "slug": "typescript",
+    "title": "TypeScript",
+    "category": "Programming Languages",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "price": "₦250,000",
+    "short_description": "Write scalable, type-safe applications with interfaces, generics, union types, and strict tooling.",
+    "overview": "Write scalable, type-safe applications with interfaces, generics, union types, and strict tooling. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/typescript.svg",
+    "topics": [
+      "Static Typing & Interfaces",
+      "Generics & Utility Types",
+      "Type Narrowing",
+      "Strict Config & React TS"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: TypeScript Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to TypeScript & Core Architecture",
+          "Static Typing & Interfaces",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Generics & Utility Types",
+          "Type Narrowing",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Strict Config & React TS",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End TypeScript Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Amina Yusuf",
+    "instructor_title": "Principal Frontend Engineer",
+    "total_lessons": 18,
+    "is_programming": true,
+    "default_language": "typescript"
+  },
+  {
+    "id": "course-5",
+    "slug": "c",
+    "title": "C",
+    "category": "Programming Languages",
+    "level": "Beginner",
+    "duration": "8 Weeks",
+    "price": "₦200,000",
+    "short_description": "Understand low-level memory, pointers, structs, and systems programming fundamentals.",
+    "overview": "Understand low-level memory, pointers, structs, and systems programming fundamentals. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/c.svg",
+    "topics": [
+      "Memory & Pointers",
+      "Arrays & Strings",
+      "Structs & Dynamic Allocation",
+      "File Systems in C"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: C Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to C & Core Architecture",
+          "Memory & Pointers",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Arrays & Strings",
+          "Structs & Dynamic Allocation",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "File Systems in C",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End C Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Samuel Adeyemi",
+    "instructor_title": "Systems & Embedded Instructor",
+    "total_lessons": 20,
+    "is_programming": true,
+    "default_language": "c"
+  },
+  {
+    "id": "course-6",
+    "slug": "ccpp",
+    "title": "C++",
+    "category": "Programming Languages",
+    "level": "Intermediate",
+    "duration": "10 Weeks",
+    "price": "₦250,000",
+    "short_description": "High-performance software engineering with C++, STL containers, templates, and memory safety.",
+    "overview": "High-performance software engineering with C++, STL containers, templates, and memory safety. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/ccpp.svg",
+    "topics": [
+      "Modern C++ & References",
+      "OOP & Polymorphism",
+      "Standard Template Library",
+      "Algorithms & Performance"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: C++ Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to C++ & Core Architecture",
+          "Modern C++ & References",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "OOP & Polymorphism",
+          "Standard Template Library",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Algorithms & Performance",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End C++ Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Samuel Adeyemi",
+    "instructor_title": "Systems & Embedded Instructor",
+    "total_lessons": 22,
+    "is_programming": true,
+    "default_language": "cpp"
+  },
+  {
+    "id": "course-7",
+    "slug": "csharp",
+    "title": "C#",
+    "category": "Programming Languages",
+    "level": "Beginner",
+    "duration": "8 Weeks",
+    "price": "₦200,000",
+    "short_description": "Develop modern .NET applications with C#, LINQ, asynchronous patterns, and clean architecture.",
+    "overview": "Develop modern .NET applications with C#, LINQ, asynchronous patterns, and clean architecture. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/csharp.svg",
+    "topics": [
+      ".NET Core & C# Basics",
+      "OOP & Interfaces",
+      "LINQ Queries",
+      "Async Task Programming"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: C# Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to C# & Core Architecture",
+          ".NET Core & C# Basics",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "OOP & Interfaces",
+          "LINQ Queries",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Async Task Programming",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End C# Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Tunde Bakare",
+    "instructor_title": "Full-Stack .NET Specialist",
+    "total_lessons": 24,
+    "is_programming": true,
+    "default_language": "csharp"
+  },
+  {
+    "id": "course-8",
+    "slug": "go",
+    "title": "Go",
+    "category": "Programming Languages",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "price": "₦250,000",
+    "short_description": "Build fast concurrent microservices and CLI tools with Go goroutines, channels, and interfaces.",
+    "overview": "Build fast concurrent microservices and CLI tools with Go goroutines, channels, and interfaces. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/go.svg",
+    "topics": [
+      "Go Syntax & Packages",
+      "Interfaces & Structs",
+      "Goroutines & Channels",
+      "HTTP Services in Go"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Go Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Go & Core Architecture",
+          "Go Syntax & Packages",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Interfaces & Structs",
+          "Goroutines & Channels",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "HTTP Services in Go",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Go Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Engr. Daniel Okafor",
+    "instructor_title": "Senior Python & Systems Architect",
+    "total_lessons": 12,
+    "is_programming": true,
+    "default_language": "go"
+  },
+  {
+    "id": "course-9",
+    "slug": "swift",
+    "title": "Swift",
+    "category": "Programming Languages",
+    "level": "Beginner",
+    "duration": "8 Weeks",
+    "price": "₦200,000",
+    "short_description": "Learn Apple’s modern Swift language including optionals, protocols, closures, and value types.",
+    "overview": "Learn Apple’s modern Swift language including optionals, protocols, closures, and value types. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/swift.svg",
+    "topics": [
+      "Optionals & Safety",
+      "Protocols & Extensions",
+      "Closures & Concurrency",
+      "SwiftUI Foundations"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Swift Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Swift & Core Architecture",
+          "Optionals & Safety",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Protocols & Extensions",
+          "Closures & Concurrency",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "SwiftUI Foundations",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Swift Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Grace Mensah",
+    "instructor_title": "Lead Mobile Engineer",
+    "total_lessons": 14,
+    "is_programming": true,
+    "default_language": "swift"
+  },
+  {
+    "id": "course-10",
+    "slug": "kotlin",
+    "title": "Kotlin",
+    "category": "Programming Languages",
+    "level": "Beginner",
+    "duration": "8 Weeks",
+    "price": "₦300,000",
+    "short_description": "Write concise, null-safe Kotlin code for Android and multiplatform backend development.",
+    "overview": "Write concise, null-safe Kotlin code for Android and multiplatform backend development. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/kotlin.svg",
+    "topics": [
+      "Null Safety & Data Classes",
+      "Lambdas & Higher-Order Functions",
+      "Coroutines",
+      "Kotlin DSLs"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Kotlin Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Kotlin & Core Architecture",
+          "Null Safety & Data Classes",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Lambdas & Higher-Order Functions",
+          "Coroutines",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Kotlin DSLs",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Kotlin Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Grace Mensah",
+    "instructor_title": "Lead Mobile Engineer",
+    "total_lessons": 16,
+    "is_programming": true,
+    "default_language": "kotlin"
+  },
+  {
+    "id": "course-11",
+    "slug": "r",
+    "title": "R",
+    "category": "Programming Languages",
+    "level": "Beginner",
+    "duration": "6 Weeks",
+    "price": "₦200,000",
+    "short_description": "Harness R programming for statistical computing, vectors, data frames, and reproducible research.",
+    "overview": "Harness R programming for statistical computing, vectors, data frames, and reproducible research. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/r.svg",
+    "topics": [
+      "Vectors & Data Frames",
+      "Tidyverse Workflow",
+      "Statistical Functions",
+      "Data Reporting"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: R Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to R & Core Architecture",
+          "Vectors & Data Frames",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Tidyverse Workflow",
+          "Statistical Functions",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Data Reporting",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End R Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Ngozi Eze",
+    "instructor_title": "Lead Data Scientist",
+    "total_lessons": 18,
+    "is_programming": true,
+    "default_language": "r"
+  },
+  {
+    "id": "course-12",
+    "slug": "html",
+    "title": "HTML",
+    "category": "Web Development",
+    "level": "Beginner",
+    "duration": "3 Weeks",
+    "price": "₦300,000",
+    "short_description": "Craft semantic, accessible, SEO-friendly web page structures using modern HTML5 standards.",
+    "overview": "Craft semantic, accessible, SEO-friendly web page structures using modern HTML5 standards. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/html.svg",
+    "topics": [
+      "Semantic Elements",
+      "Forms & Validation",
+      "Media & Tables",
+      "Web Accessibility (ARIA)"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: HTML Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to HTML & Core Architecture",
+          "Semantic Elements",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Forms & Validation",
+          "Media & Tables",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Web Accessibility (ARIA)",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End HTML Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Amina Yusuf",
+    "instructor_title": "Principal Frontend Engineer",
+    "total_lessons": 20,
+    "is_programming": true,
+    "default_language": "html"
+  },
+  {
+    "id": "course-13",
+    "slug": "css",
+    "title": "CSS",
+    "category": "Web Development",
+    "level": "Beginner",
+    "duration": "4 Weeks",
+    "price": "₦200,000",
+    "short_description": "Design responsive, pixel-accurate layouts using Flexbox, CSS Grid, custom properties, and animations.",
+    "overview": "Design responsive, pixel-accurate layouts using Flexbox, CSS Grid, custom properties, and animations. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/css.svg",
+    "topics": [
+      "Box Model & Selectors",
+      "Flexbox & CSS Grid",
+      "Responsive Breakpoints",
+      "Transitions & Variables"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: CSS Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to CSS & Core Architecture",
+          "Box Model & Selectors",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Flexbox & CSS Grid",
+          "Responsive Breakpoints",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Transitions & Variables",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End CSS Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Amina Yusuf",
+    "instructor_title": "Principal Frontend Engineer",
+    "total_lessons": 22,
+    "is_programming": true,
+    "default_language": "css"
+  },
+  {
+    "id": "course-14",
+    "slug": "javascript-web",
+    "title": "JavaScript (Web)",
+    "category": "Web Development",
+    "level": "Beginner",
+    "duration": "8 Weeks",
+    "price": "₦300,000",
+    "short_description": "Add rich client-side interactivity, state handling, and Fetch API communication to web applications.",
+    "overview": "Add rich client-side interactivity, state handling, and Fetch API communication to web applications. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/javascript-web.svg",
+    "topics": [
+      "DOM Manipulation",
+      "Browser Events",
+      "Fetch & REST APIs",
+      "Client Storage"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: JavaScript (Web) Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to JavaScript (Web) & Core Architecture",
+          "DOM Manipulation",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Browser Events",
+          "Fetch & REST APIs",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Client Storage",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End JavaScript (Web) Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Amina Yusuf",
+    "instructor_title": "Principal Frontend Engineer",
+    "total_lessons": 24,
+    "is_programming": true,
+    "default_language": "javascript"
+  },
+  {
+    "id": "course-15",
+    "slug": "react-js",
+    "title": "React.js",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "8 Weeks",
+    "price": "₦250,000",
+    "short_description": "Build production SPAs with React components, Hooks, routing, state architecture, and API integration.",
+    "overview": "Build production SPAs with React components, Hooks, routing, state architecture, and API integration. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/react-js.svg",
+    "topics": [
+      "JSX & Component Design",
+      "Hooks & State Management",
+      "React Router & Forms",
+      "Performance & Testing"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: React.js Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to React.js & Core Architecture",
+          "JSX & Component Design",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Hooks & State Management",
+          "React Router & Forms",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Performance & Testing",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End React.js Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Amina Yusuf",
+    "instructor_title": "Principal Frontend Engineer",
+    "total_lessons": 12,
+    "is_programming": true,
+    "default_language": "typescript"
+  },
+  {
+    "id": "course-16",
+    "slug": "angular",
+    "title": "Angular",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "8 Weeks",
+    "price": "₦250,000",
+    "short_description": "Develop structured enterprise web apps with Angular components, RxJS observables, and dependency injection.",
+    "overview": "Develop structured enterprise web apps with Angular components, RxJS observables, and dependency injection. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/angular.svg",
+    "topics": [
+      "Components & Directives",
+      "Services & DI",
+      "RxJS & Reactive Forms",
+      "Routing & Guards"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Angular Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Angular & Core Architecture",
+          "Components & Directives",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Services & DI",
+          "RxJS & Reactive Forms",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Routing & Guards",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Angular Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Tunde Bakare",
+    "instructor_title": "Full-Stack .NET Specialist",
+    "total_lessons": 14,
+    "is_programming": true,
+    "default_language": "typescript"
+  },
+  {
+    "id": "course-17",
+    "slug": "vue-js",
+    "title": "Vue.js",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "price": "₦250,000",
+    "short_description": "Create intuitive reactive user interfaces with Vue 3 Composition API, Pinia, and Vue Router.",
+    "overview": "Create intuitive reactive user interfaces with Vue 3 Composition API, Pinia, and Vue Router. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/vue-js.svg",
+    "topics": [
+      "Composition API",
+      "Directives & Reactivity",
+      "Pinia Store",
+      "Component Architecture"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Vue.js Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Vue.js & Core Architecture",
+          "Composition API",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Directives & Reactivity",
+          "Pinia Store",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Component Architecture",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Vue.js Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Amina Yusuf",
+    "instructor_title": "Principal Frontend Engineer",
+    "total_lessons": 16,
+    "is_programming": true,
+    "default_language": "javascript"
+  },
+  {
+    "id": "course-18",
+    "slug": "node-js",
+    "title": "Node.js",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "8 Weeks",
+    "price": "₦250,000",
+    "short_description": "Build scalable event-driven server applications, streams, and backend services using Node.js.",
+    "overview": "Build scalable event-driven server applications, streams, and backend services using Node.js. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/node-js.svg",
+    "topics": [
+      "Event Loop & Modules",
+      "File System & Streams",
+      "Authentication & JWT",
+      "Production Deployment"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Node.js Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Node.js & Core Architecture",
+          "Event Loop & Modules",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "File System & Streams",
+          "Authentication & JWT",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Production Deployment",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Node.js Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Chidi Nwosu",
+    "instructor_title": "Enterprise Backend Engineer",
+    "total_lessons": 18,
+    "is_programming": true,
+    "default_language": "javascript"
+  },
+  {
+    "id": "course-19",
+    "slug": "express-js",
+    "title": "Express.js",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "price": "₦250,000",
+    "short_description": "Design fast RESTful APIs and middleware pipelines using Express.js and validation schemas.",
+    "overview": "Design fast RESTful APIs and middleware pipelines using Express.js and validation schemas. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/express-js.svg",
+    "topics": [
+      "Routing & Controllers",
+      "Custom Middleware",
+      "Error Handling & Security",
+      "Database Integration"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Express.js Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Express.js & Core Architecture",
+          "Routing & Controllers",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Custom Middleware",
+          "Error Handling & Security",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Database Integration",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Express.js Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Chidi Nwosu",
+    "instructor_title": "Enterprise Backend Engineer",
+    "total_lessons": 20,
+    "is_programming": true,
+    "default_language": "javascript"
+  },
+  {
+    "id": "course-20",
+    "slug": "django",
+    "title": "Django",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "10 Weeks",
+    "price": "₦250,000",
+    "short_description": "Master Python’s batteries-included web framework including ORM, Django Admin, Auth, and DRF.",
+    "overview": "Master Python’s batteries-included web framework including ORM, Django Admin, Auth, and DRF. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/django.svg",
+    "topics": [
+      "Models & Django ORM",
+      "Views & Templates",
+      "Django REST Framework",
+      "Security & Deployment"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Django Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Django & Core Architecture",
+          "Models & Django ORM",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Views & Templates",
+          "Django REST Framework",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Security & Deployment",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Django Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Engr. Daniel Okafor",
+    "instructor_title": "Senior Python & Systems Architect",
+    "total_lessons": 22,
+    "is_programming": true,
+    "default_language": "python"
+  },
+  {
+    "id": "course-21",
+    "slug": "flask",
+    "title": "Flask",
+    "category": "Web Development",
+    "level": "Beginner",
+    "duration": "6 Weeks",
+    "price": "₦200,000",
+    "short_description": "Build lightweight, modular Python web applications and microservices with Flask and Blueprints.",
+    "overview": "Build lightweight, modular Python web applications and microservices with Flask and Blueprints. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/flask.svg",
+    "topics": [
+      "Routing & Jinja2",
+      "Blueprints & Forms",
+      "SQLAlchemy ORM",
+      "REST Services"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Flask Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Flask & Core Architecture",
+          "Routing & Jinja2",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Blueprints & Forms",
+          "SQLAlchemy ORM",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "REST Services",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Flask Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Engr. Daniel Okafor",
+    "instructor_title": "Senior Python & Systems Architect",
+    "total_lessons": 24,
+    "is_programming": true,
+    "default_language": "python"
+  },
+  {
+    "id": "course-22",
+    "slug": "fastapi",
+    "title": "FastAPI",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "price": "₦250,000",
+    "short_description": "Create high-speed async Python APIs with automatic OpenAPI docs and Pydantic validation.",
+    "overview": "Create high-speed async Python APIs with automatic OpenAPI docs and Pydantic validation. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/fastapi.svg",
+    "topics": [
+      "Pydantic Schemas",
+      "Async Endpoints",
+      "Dependency Injection",
+      "OAuth2 & JWT Auth"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: FastAPI Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to FastAPI & Core Architecture",
+          "Pydantic Schemas",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Async Endpoints",
+          "Dependency Injection",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "OAuth2 & JWT Auth",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End FastAPI Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Engr. Daniel Okafor",
+    "instructor_title": "Senior Python & Systems Architect",
+    "total_lessons": 12,
+    "is_programming": true,
+    "default_language": "python"
+  },
+  {
+    "id": "course-23",
+    "slug": "php",
+    "title": "PHP",
+    "category": "Web Development",
+    "level": "Beginner",
+    "duration": "6 Weeks",
+    "price": "₦200,000",
+    "short_description": "Build dynamic server-side websites with modern PHP 8+, PDO database queries, and sessions.",
+    "overview": "Build dynamic server-side websites with modern PHP 8+, PDO database queries, and sessions. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/php.svg",
+    "topics": [
+      "PHP 8 Syntax",
+      "Forms & Sessions",
+      "OOP in PHP",
+      "PDO & Security"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: PHP Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to PHP & Core Architecture",
+          "PHP 8 Syntax",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Forms & Sessions",
+          "OOP in PHP",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "PDO & Security",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End PHP Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Tunde Bakare",
+    "instructor_title": "Full-Stack Web Instructor",
+    "total_lessons": 14,
+    "is_programming": true,
+    "default_language": "php"
+  },
+  {
+    "id": "course-24",
+    "slug": "laravel",
+    "title": "Laravel",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "8 Weeks",
+    "price": "₦250,000",
+    "short_description": "Architect elegant PHP applications using Laravel Eloquent ORM, Blade, queues, and API resources.",
+    "overview": "Architect elegant PHP applications using Laravel Eloquent ORM, Blade, queues, and API resources. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/laravel.svg",
+    "topics": [
+      "MVC & Routing",
+      "Eloquent Relationships",
+      "Auth & Policies",
+      "Queues & Testing"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Laravel Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Laravel & Core Architecture",
+          "MVC & Routing",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Eloquent Relationships",
+          "Auth & Policies",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Queues & Testing",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Laravel Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Tunde Bakare",
+    "instructor_title": "Full-Stack Web Instructor",
+    "total_lessons": 16,
+    "is_programming": true,
+    "default_language": "php"
+  },
+  {
+    "id": "course-25",
+    "slug": "database-management-web",
+    "title": "Database Management (Web)",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "price": "₦250,000",
+    "short_description": "Connect web backends cleanly to relational and NoSQL databases with migrations and indexing.",
+    "overview": "Connect web backends cleanly to relational and NoSQL databases with migrations and indexing. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/database-management-web.svg",
+    "topics": [
+      "Schema Modeling",
+      "Migrations & Seeds",
+      "Query Optimization",
+      "Connection Pooling"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Database Management (Web) Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Database Management (Web) & Core Architecture",
+          "Schema Modeling",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Migrations & Seeds",
+          "Query Optimization",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Connection Pooling",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Database Management (Web) Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Chidi Nwosu",
+    "instructor_title": "Enterprise Backend Engineer",
+    "total_lessons": 18,
+    "is_programming": true,
+    "default_language": "sql"
+  },
+  {
+    "id": "course-26",
+    "slug": "rest-api-development",
+    "title": "REST API Development",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "price": "₦250,000",
+    "short_description": "Design, secure, document, and test production RESTful APIs with OpenAPI, pagination, and rate limiting.",
+    "overview": "Design, secure, document, and test production RESTful APIs with OpenAPI, pagination, and rate limiting. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/rest-api-development.svg",
+    "topics": [
+      "HTTP Semantics & Status Codes",
+      "Authentication & RBAC",
+      "Pagination & Filtering",
+      "API Testing & Docs"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: REST API Development Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to REST API Development & Core Architecture",
+          "HTTP Semantics & Status Codes",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Authentication & RBAC",
+          "Pagination & Filtering",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "API Testing & Docs",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End REST API Development Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Engr. Daniel Okafor",
+    "instructor_title": "Senior Python & Systems Architect",
+    "total_lessons": 20,
+    "is_programming": true,
+    "default_language": "python"
+  },
+  {
+    "id": "course-27",
+    "slug": "flutter",
+    "title": "Flutter",
+    "category": "Mobile Development",
+    "level": "Beginner",
+    "duration": "10 Weeks",
+    "price": "₦200,000",
+    "short_description": "Build beautiful cross-platform iOS and Android apps from one codebase using Flutter widgets.",
+    "overview": "Build beautiful cross-platform iOS and Android apps from one codebase using Flutter widgets. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/flutter.svg",
+    "topics": [
+      "Widget Tree & Layouts",
+      "State Management",
+      "REST APIs & Storage",
+      "App Store Publishing"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Flutter Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Flutter & Core Architecture",
+          "Widget Tree & Layouts",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "State Management",
+          "REST APIs & Storage",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "App Store Publishing",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Flutter Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Grace Mensah",
+    "instructor_title": "Lead Mobile Engineer",
+    "total_lessons": 22,
+    "is_programming": true,
+    "default_language": "dart"
+  },
+  {
+    "id": "course-28",
+    "slug": "dart",
+    "title": "Dart",
+    "category": "Mobile Development",
+    "level": "Beginner",
+    "duration": "5 Weeks",
+    "price": "₦300,000",
+    "short_description": "Master Dart’s sound null safety, async futures, streams, and object-oriented patterns.",
+    "overview": "Master Dart’s sound null safety, async futures, streams, and object-oriented patterns. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/dart.svg",
+    "topics": [
+      "Null Safety & Types",
+      "Mixins & Classes",
+      "Futures & Streams",
+      "Package Tooling"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Dart Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Dart & Core Architecture",
+          "Null Safety & Types",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Mixins & Classes",
+          "Futures & Streams",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Package Tooling",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Dart Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Grace Mensah",
+    "instructor_title": "Lead Mobile Engineer",
+    "total_lessons": 24,
+    "is_programming": true,
+    "default_language": "dart"
+  },
+  {
+    "id": "course-29",
+    "slug": "react-native",
+    "title": "React Native",
+    "category": "Mobile Development",
+    "level": "Intermediate",
+    "duration": "8 Weeks",
+    "price": "₦250,000",
+    "short_description": "Leverage React and TypeScript to ship native-feeling mobile applications across Android and iOS.",
+    "overview": "Leverage React and TypeScript to ship native-feeling mobile applications across Android and iOS. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/react-native.svg",
+    "topics": [
+      "Native Components",
+      "React Navigation",
+      "Device APIs & Camera",
+      "Animations & Builds"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: React Native Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to React Native & Core Architecture",
+          "Native Components",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "React Navigation",
+          "Device APIs & Camera",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Animations & Builds",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End React Native Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Amina Yusuf",
+    "instructor_title": "Principal Frontend Engineer",
+    "total_lessons": 12,
+    "is_programming": true,
+    "default_language": "typescript"
+  },
+  {
+    "id": "course-30",
+    "slug": "android-development",
+    "title": "Android Development",
+    "category": "Mobile Development",
+    "level": "Intermediate",
+    "duration": "10 Weeks",
+    "price": "₦250,000",
+    "short_description": "Build modern native Android apps with Kotlin, Jetpack Compose, Room DB, and MVVM architecture.",
+    "overview": "Build modern native Android apps with Kotlin, Jetpack Compose, Room DB, and MVVM architecture. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/android-development.svg",
+    "topics": [
+      "Jetpack Compose UI",
+      "MVVM & ViewModels",
+      "Room & Retrofit",
+      "Background WorkManager"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Android Development Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Android Development & Core Architecture",
+          "Jetpack Compose UI",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "MVVM & ViewModels",
+          "Room & Retrofit",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Background WorkManager",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Android Development Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Grace Mensah",
+    "instructor_title": "Lead Mobile Engineer",
+    "total_lessons": 14,
+    "is_programming": true,
+    "default_language": "kotlin"
+  },
+  {
+    "id": "course-31",
+    "slug": "ios-development",
+    "title": "iOS Development",
+    "category": "Mobile Development",
+    "level": "Intermediate",
+    "duration": "10 Weeks",
+    "price": "₦250,000",
+    "short_description": "Craft native iPhone and iPad applications using Swift, SwiftUI, CoreData, and Apple HIG.",
+    "overview": "Craft native iPhone and iPad applications using Swift, SwiftUI, CoreData, and Apple HIG. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/ios-development.svg",
+    "topics": [
+      "SwiftUI Declarative Views",
+      "Navigation & State",
+      "Networking & Codable",
+      "CoreData Persistence"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: iOS Development Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to iOS Development & Core Architecture",
+          "SwiftUI Declarative Views",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Navigation & State",
+          "Networking & Codable",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "CoreData Persistence",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End iOS Development Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Grace Mensah",
+    "instructor_title": "Lead Mobile Engineer",
+    "total_lessons": 16,
+    "is_programming": true,
+    "default_language": "swift"
+  },
+  {
+    "id": "course-32",
+    "slug": "microsoft-excel",
+    "title": "Microsoft Excel",
+    "category": "Data Analytics",
+    "level": "Beginner",
+    "duration": "4 Weeks",
+    "price": "₦300,000",
+    "short_description": "Master spreadsheets, essential formulas, cleaning workflows, charts, and business reporting.",
+    "overview": "Master spreadsheets, essential formulas, cleaning workflows, charts, and business reporting. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/microsoft-excel.svg",
+    "topics": [
+      "Formulas & Functions",
+      "Data Cleaning",
+      "Pivot Tables Intro",
+      "Business Charts"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Microsoft Excel Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Microsoft Excel & Core Architecture",
+          "Formulas & Functions",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Data Cleaning",
+          "Pivot Tables Intro",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Business Charts",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Microsoft Excel Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Ngozi Eze",
+    "instructor_title": "Lead Data Scientist",
+    "total_lessons": 18,
+    "is_programming": false
+  },
+  {
+    "id": "course-33",
+    "slug": "advanced-excel",
+    "title": "Advanced Excel",
+    "category": "Data Analytics",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "price": "₦250,000",
+    "short_description": "Automate financial and operational models with XLOOKUP, Power Query, DAX, and dynamic dashboards.",
+    "overview": "Automate financial and operational models with XLOOKUP, Power Query, DAX, and dynamic dashboards. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/advanced-excel.svg",
+    "topics": [
+      "XLOOKUP & Index/Match",
+      "Power Query ETL",
+      "Interactive Dashboards",
+      "Macros & Automation"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Advanced Excel Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Advanced Excel & Core Architecture",
+          "XLOOKUP & Index/Match",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Power Query ETL",
+          "Interactive Dashboards",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Macros & Automation",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Advanced Excel Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Ngozi Eze",
+    "instructor_title": "Lead Data Scientist",
+    "total_lessons": 20,
+    "is_programming": false
+  },
+  {
+    "id": "course-34",
+    "slug": "sql",
+    "title": "SQL",
+    "category": "Data Analytics",
+    "level": "Beginner",
+    "duration": "6 Weeks",
+    "price": "₦300,000",
+    "short_description": "Query, aggregate, join, and analyze relational datasets with confidence using industry-standard SQL.",
+    "overview": "Query, aggregate, join, and analyze relational datasets with confidence using industry-standard SQL. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/sql.svg",
+    "topics": [
+      "SELECT & Filtering",
+      "Joins & Subqueries",
+      "Window Functions",
+      "CTEs & Aggregations"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: SQL Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to SQL & Core Architecture",
+          "SELECT & Filtering",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Joins & Subqueries",
+          "Window Functions",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "CTEs & Aggregations",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End SQL Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Ngozi Eze",
+    "instructor_title": "Lead Data Scientist",
+    "total_lessons": 22,
+    "is_programming": true,
+    "default_language": "sql"
+  },
+  {
+    "id": "course-35",
+    "slug": "power-bi",
+    "title": "Power BI",
+    "category": "Data Analytics",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "price": "₦250,000",
+    "short_description": "Transform raw company data into executive-ready interactive dashboards with Power BI and DAX.",
+    "overview": "Transform raw company data into executive-ready interactive dashboards with Power BI and DAX. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/power-bi.svg",
+    "topics": [
+      "Data Modeling & Star Schema",
+      "Power Query Transforms",
+      "DAX Measures",
+      "Interactive Publishing"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Power BI Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Power BI & Core Architecture",
+          "Data Modeling & Star Schema",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Power Query Transforms",
+          "DAX Measures",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Interactive Publishing",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Power BI Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Ngozi Eze",
+    "instructor_title": "Lead Data Scientist",
+    "total_lessons": 24,
+    "is_programming": false
+  },
+  {
+    "id": "course-36",
+    "slug": "python-for-data-analysis",
+    "title": "Python for Data Analysis",
+    "category": "Data Analytics",
+    "level": "Intermediate",
+    "duration": "8 Weeks",
+    "price": "₦250,000",
+    "short_description": "Clean, wrangle, and extract insights from large datasets using Pandas, NumPy, and Jupyter.",
+    "overview": "Clean, wrangle, and extract insights from large datasets using Pandas, NumPy, and Jupyter. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/python-for-data-analysis.svg",
+    "topics": [
+      "NumPy Arrays",
+      "Pandas DataFrames",
+      "Exploratory Data Analysis",
+      "Automated Pipelines"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Python for Data Analysis Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Python for Data Analysis & Core Architecture",
+          "NumPy Arrays",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Pandas DataFrames",
+          "Exploratory Data Analysis",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Automated Pipelines",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Python for Data Analysis Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Ngozi Eze",
+    "instructor_title": "Lead Data Scientist",
+    "total_lessons": 12,
+    "is_programming": true,
+    "default_language": "python"
+  },
+  {
+    "id": "course-37",
+    "slug": "r-for-data-analysis",
+    "title": "R for Data Analysis",
+    "category": "Data Analytics",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "price": "₦250,000",
+    "short_description": "Analyze and model datasets efficiently with R, dplyr, tidyr, and R Markdown.",
+    "overview": "Analyze and model datasets efficiently with R, dplyr, tidyr, and R Markdown. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/r-for-data-analysis.svg",
+    "topics": [
+      "Data Wrangling with dplyr",
+      "Reshaping with tidyr",
+      "Hypothesis Testing",
+      "R Markdown Reports"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: R for Data Analysis Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to R for Data Analysis & Core Architecture",
+          "Data Wrangling with dplyr",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Reshaping with tidyr",
+          "Hypothesis Testing",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "R Markdown Reports",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End R for Data Analysis Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Ngozi Eze",
+    "instructor_title": "Lead Data Scientist",
+    "total_lessons": 14,
+    "is_programming": true,
+    "default_language": "r"
+  },
+  {
+    "id": "course-38",
+    "slug": "statistics",
+    "title": "Statistics",
+    "category": "Data Analytics",
+    "level": "Beginner",
+    "duration": "6 Weeks",
+    "price": "₦300,000",
+    "short_description": "Build strong quantitative intuition in probability, distributions, A/B testing, and regression.",
+    "overview": "Build strong quantitative intuition in probability, distributions, A/B testing, and regression. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/statistics.svg",
+    "topics": [
+      "Descriptive Statistics",
+      "Probability Distributions",
+      "Confidence Intervals & A/B Tests",
+      "Linear Regression"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Statistics Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Statistics & Core Architecture",
+          "Descriptive Statistics",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Probability Distributions",
+          "Confidence Intervals & A/B Tests",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Linear Regression",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Statistics Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Ngozi Eze",
+    "instructor_title": "Lead Data Scientist",
+    "total_lessons": 16,
+    "is_programming": false
+  },
+  {
+    "id": "course-39",
+    "slug": "data-visualization",
+    "title": "Data Visualization",
+    "category": "Data Analytics",
+    "level": "Beginner",
+    "duration": "5 Weeks",
+    "price": "₦200,000",
+    "short_description": "Communicate complex analytical stories clearly using visual hierarchy, Matplotlib, Seaborn, and BI tools.",
+    "overview": "Communicate complex analytical stories clearly using visual hierarchy, Matplotlib, Seaborn, and BI tools. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/data-visualization.svg",
+    "topics": [
+      "Visual Encoding Principles",
+      "Chart Selection",
+      "Python Plotting",
+      "Executive Storytelling"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Data Visualization Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Data Visualization & Core Architecture",
+          "Visual Encoding Principles",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Chart Selection",
+          "Python Plotting",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Executive Storytelling",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Data Visualization Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Ngozi Eze",
+    "instructor_title": "Lead Data Scientist",
+    "total_lessons": 18,
+    "is_programming": true,
+    "default_language": "python"
+  },
+  {
+    "id": "course-40",
+    "slug": "mysql",
+    "title": "MySQL",
+    "category": "Database Management",
+    "level": "Beginner",
+    "duration": "6 Weeks",
+    "price": "₦300,000",
+    "short_description": "Install, model, query, and administer reliable MySQL databases for web and enterprise apps.",
+    "overview": "Install, model, query, and administer reliable MySQL databases for web and enterprise apps. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/mysql.svg",
+    "topics": [
+      "Tables & Constraints",
+      "Joins & Views",
+      "Stored Procedures",
+      "Backup & Indexing"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: MySQL Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to MySQL & Core Architecture",
+          "Tables & Constraints",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Joins & Views",
+          "Stored Procedures",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Backup & Indexing",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End MySQL Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Chidi Nwosu",
+    "instructor_title": "Database & Backend Lead",
+    "total_lessons": 20,
+    "is_programming": true,
+    "default_language": "sql"
+  },
+  {
+    "id": "course-41",
+    "slug": "postgresql",
+    "title": "PostgreSQL",
+    "category": "Database Management",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "price": "₦250,000",
+    "short_description": "Master advanced PostgreSQL features including JSONB, CTEs, full-text search, and query tuning.",
+    "overview": "Master advanced PostgreSQL features including JSONB, CTEs, full-text search, and query tuning. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/postgresql.svg",
+    "topics": [
+      "ACID & Transactions",
+      "JSONB & Indexing",
+      "Explain Analyze Tuning",
+      "Roles & Replication"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: PostgreSQL Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to PostgreSQL & Core Architecture",
+          "ACID & Transactions",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "JSONB & Indexing",
+          "Explain Analyze Tuning",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Roles & Replication",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End PostgreSQL Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Chidi Nwosu",
+    "instructor_title": "Database & Backend Lead",
+    "total_lessons": 22,
+    "is_programming": true,
+    "default_language": "sql"
+  },
+  {
+    "id": "course-42",
+    "slug": "sqlite",
+    "title": "SQLite",
+    "category": "Database Management",
+    "level": "Beginner",
+    "duration": "4 Weeks",
+    "price": "₦300,000",
+    "short_description": "Embed lightweight zero-configuration SQL databases in mobile, desktop, and edge applications.",
+    "overview": "Embed lightweight zero-configuration SQL databases in mobile, desktop, and edge applications. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/sqlite.svg",
+    "topics": [
+      "Embedded Storage",
+      "SQLite Schema & Pragmas",
+      "Local Caching Patterns",
+      "Mobile Integration"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: SQLite Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to SQLite & Core Architecture",
+          "Embedded Storage",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "SQLite Schema & Pragmas",
+          "Local Caching Patterns",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Mobile Integration",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End SQLite Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Chidi Nwosu",
+    "instructor_title": "Database & Backend Lead",
+    "total_lessons": 24,
+    "is_programming": true,
+    "default_language": "sql"
+  },
+  {
+    "id": "course-43",
+    "slug": "mongodb",
+    "title": "MongoDB",
+    "category": "Database Management",
+    "level": "Intermediate",
+    "duration": "6 Weeks",
+    "price": "₦250,000",
+    "short_description": "Design flexible document schemas, aggregation pipelines, and indexed collections in MongoDB.",
+    "overview": "Design flexible document schemas, aggregation pipelines, and indexed collections in MongoDB. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/mongodb.svg",
+    "topics": [
+      "Document Data Modeling",
+      "CRUD & Query Operators",
+      "Aggregation Pipelines",
+      "Indexing & Atlas"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: MongoDB Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to MongoDB & Core Architecture",
+          "Document Data Modeling",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "CRUD & Query Operators",
+          "Aggregation Pipelines",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Indexing & Atlas",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End MongoDB Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Chidi Nwosu",
+    "instructor_title": "Database & Backend Lead",
+    "total_lessons": 12,
+    "is_programming": true,
+    "default_language": "javascript"
+  },
+  {
+    "id": "course-44",
+    "slug": "database-design",
+    "title": "Database Design",
+    "category": "Database Management",
+    "level": "Intermediate",
+    "duration": "5 Weeks",
+    "price": "₦250,000",
+    "short_description": "Architect normalized, scalable entity-relationship schemas from business requirements.",
+    "overview": "Architect normalized, scalable entity-relationship schemas from business requirements. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/database-design.svg",
+    "topics": [
+      "ER Diagrams",
+      "1NF, 2NF, 3NF & BCNF",
+      "Foreign Keys & Integrity",
+      "Denormalization Tradeoffs"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Database Design Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Database Design & Core Architecture",
+          "ER Diagrams",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "1NF, 2NF, 3NF & BCNF",
+          "Foreign Keys & Integrity",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Denormalization Tradeoffs",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Database Design Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Chidi Nwosu",
+    "instructor_title": "Database & Backend Lead",
+    "total_lessons": 14,
+    "is_programming": false
+  },
+  {
+    "id": "course-45",
+    "slug": "ui-ux-design",
+    "title": "UI/UX Design",
+    "category": "Design & Creative Technology",
+    "level": "Beginner",
+    "duration": "8 Weeks",
+    "price": "₦200,000",
+    "short_description": "Learn user research, wireframing, usability testing, and clean modern interface systems.",
+    "overview": "Learn user research, wireframing, usability testing, and clean modern interface systems. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/ui-ux-design.svg",
+    "topics": [
+      "User Research & Personas",
+      "Information Architecture",
+      "Wireframes & Prototypes",
+      "Usability Testing"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: UI/UX Design Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to UI/UX Design & Core Architecture",
+          "User Research & Personas",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Information Architecture",
+          "Wireframes & Prototypes",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Usability Testing",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End UI/UX Design Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Kemi Adebayo",
+    "instructor_title": "Principal Product Designer",
+    "total_lessons": 16,
+    "is_programming": false
+  },
+  {
+    "id": "course-46",
+    "slug": "figma",
+    "title": "Figma",
+    "category": "Design & Creative Technology",
+    "level": "Beginner",
+    "duration": "6 Weeks",
+    "price": "₦300,000",
+    "short_description": "Design responsive apps, component libraries, auto-layout frames, and interactive prototypes in Figma.",
+    "overview": "Design responsive apps, component libraries, auto-layout frames, and interactive prototypes in Figma. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/figma.svg",
+    "topics": [
+      "Auto Layout & Constraints",
+      "Design Tokens & Variables",
+      "Component Variants",
+      "Interactive Prototyping"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Figma Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Figma & Core Architecture",
+          "Auto Layout & Constraints",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Design Tokens & Variables",
+          "Component Variants",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Interactive Prototyping",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Figma Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Kemi Adebayo",
+    "instructor_title": "Principal Product Designer",
+    "total_lessons": 18,
+    "is_programming": false
+  },
+  {
+    "id": "course-47",
+    "slug": "coreldraw",
+    "title": "CorelDRAW",
+    "category": "Design & Creative Technology",
+    "level": "Beginner",
+    "duration": "5 Weeks",
+    "price": "₦200,000",
+    "short_description": "Create crisp vector logos, print layouts, packaging, and brand stationery with CorelDRAW.",
+    "overview": "Create crisp vector logos, print layouts, packaging, and brand stationery with CorelDRAW. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/coreldraw.svg",
+    "topics": [
+      "Vector Curves & Nodes",
+      "Typography & Layout",
+      "Print Color Profiles",
+      "Brand Collateral"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: CorelDRAW Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to CorelDRAW & Core Architecture",
+          "Vector Curves & Nodes",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Typography & Layout",
+          "Print Color Profiles",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Brand Collateral",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End CorelDRAW Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Kemi Adebayo",
+    "instructor_title": "Principal Product Designer",
+    "total_lessons": 20,
+    "is_programming": false
+  },
+  {
+    "id": "course-48",
+    "slug": "graphic-design",
+    "title": "Graphic Design",
+    "category": "Design & Creative Technology",
+    "level": "Beginner",
+    "duration": "6 Weeks",
+    "price": "₦300,000",
+    "short_description": "Master composition, typography, color theory, and visual brand storytelling for digital and print.",
+    "overview": "Master composition, typography, color theory, and visual brand storytelling for digital and print. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/graphic-design.svg",
+    "topics": [
+      "Color & Contrast",
+      "Grid Systems",
+      "Brand Identity Systems",
+      "Marketing Visuals"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Graphic Design Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Graphic Design & Core Architecture",
+          "Color & Contrast",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Grid Systems",
+          "Brand Identity Systems",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Marketing Visuals",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Graphic Design Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Kemi Adebayo",
+    "instructor_title": "Principal Product Designer",
+    "total_lessons": 22,
+    "is_programming": false
+  },
+  {
+    "id": "course-49",
+    "slug": "adobe-photoshop",
+    "title": "Adobe Photoshop",
+    "category": "Design & Creative Technology",
+    "level": "Beginner",
+    "duration": "6 Weeks",
+    "price": "₦200,000",
+    "short_description": "Retouch photography, composite layered artwork, and craft social/web graphics in Photoshop.",
+    "overview": "Retouch photography, composite layered artwork, and craft social/web graphics in Photoshop. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/adobe-photoshop.svg",
+    "topics": [
+      "Layers & Masking",
+      "Color Grading & Retouching",
+      "Smart Objects",
+      "Web & Print Export"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Adobe Photoshop Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Adobe Photoshop & Core Architecture",
+          "Layers & Masking",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Color Grading & Retouching",
+          "Smart Objects",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Web & Print Export",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Adobe Photoshop Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Kemi Adebayo",
+    "instructor_title": "Principal Product Designer",
+    "total_lessons": 24,
+    "is_programming": false
+  },
+  {
+    "id": "course-50",
+    "slug": "cybersecurity",
+    "title": "Cybersecurity",
+    "category": "Other Technology Skills",
+    "level": "Intermediate",
+    "duration": "10 Weeks",
+    "price": "₦250,000",
+    "short_description": "Protect networks and applications through threat modeling, OWASP defense, and security auditing.",
+    "overview": "Protect networks and applications through threat modeling, OWASP defense, and security auditing. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/cybersecurity.svg",
+    "topics": [
+      "Network Security Basics",
+      "OWASP Top 10",
+      "Identity & Encryption",
+      "Incident Response"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Cybersecurity Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Cybersecurity & Core Architecture",
+          "Network Security Basics",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "OWASP Top 10",
+          "Identity & Encryption",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Incident Response",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Cybersecurity Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Ibrahim Bello",
+    "instructor_title": "Security & Cloud Architect",
+    "total_lessons": 12,
+    "is_programming": false
+  },
+  {
+    "id": "course-51",
+    "slug": "artificial-intelligence",
+    "title": "Artificial Intelligence",
+    "category": "Other Technology Skills",
+    "level": "Intermediate",
+    "duration": "8 Weeks",
+    "price": "₦250,000",
+    "short_description": "Understand AI agents, LLM prompting, embeddings, search algorithms, and applied intelligent systems.",
+    "overview": "Understand AI agents, LLM prompting, embeddings, search algorithms, and applied intelligent systems. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/artificial-intelligence.svg",
+    "topics": [
+      "Foundations of AI",
+      "Prompt Engineering & LLMs",
+      "Vector Search & RAG",
+      "AI Ethics & Safety"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Artificial Intelligence Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Artificial Intelligence & Core Architecture",
+          "Foundations of AI",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Prompt Engineering & LLMs",
+          "Vector Search & RAG",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "AI Ethics & Safety",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Artificial Intelligence Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Ngozi Eze",
+    "instructor_title": "Lead Data & AI Scientist",
+    "total_lessons": 14,
+    "is_programming": true,
+    "default_language": "python"
+  },
+  {
+    "id": "course-52",
+    "slug": "machine-learning",
+    "title": "Machine Learning",
+    "category": "Other Technology Skills",
+    "level": "Advanced",
+    "duration": "10 Weeks",
+    "price": "₦200,000",
+    "short_description": "Train, evaluate, and deploy supervised and unsupervised ML models with Scikit-Learn and Python.",
+    "overview": "Train, evaluate, and deploy supervised and unsupervised ML models with Scikit-Learn and Python. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/machine-learning.svg",
+    "topics": [
+      "Feature Engineering",
+      "Regression & Classification",
+      "Model Evaluation & Tuning",
+      "Model Deployment"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Machine Learning Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Machine Learning & Core Architecture",
+          "Feature Engineering",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Regression & Classification",
+          "Model Evaluation & Tuning",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Model Deployment",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Machine Learning Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Dr. Ngozi Eze",
+    "instructor_title": "Lead Data & AI Scientist",
+    "total_lessons": 16,
+    "is_programming": true,
+    "default_language": "python"
+  },
+  {
+    "id": "course-53",
+    "slug": "git-and-github",
+    "title": "Git and GitHub",
+    "category": "Other Technology Skills",
+    "level": "Beginner",
+    "duration": "3 Weeks",
+    "price": "₦200,000",
+    "short_description": "Collaborate professionally using branching, pull requests, merge conflict resolution, and CI workflows.",
+    "overview": "Collaborate professionally using branching, pull requests, merge conflict resolution, and CI workflows. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/git-and-github.svg",
+    "topics": [
+      "Commits & History",
+      "Branching & Merging",
+      "Pull Requests & Code Review",
+      "GitHub Actions Intro"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Git and GitHub Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Git and GitHub & Core Architecture",
+          "Commits & History",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Branching & Merging",
+          "Pull Requests & Code Review",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "GitHub Actions Intro",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Git and GitHub Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Engr. Daniel Okafor",
+    "instructor_title": "Senior Python & Systems Architect",
+    "total_lessons": 18,
+    "is_programming": true,
+    "default_language": "shell"
+  },
+  {
+    "id": "course-54",
+    "slug": "software-engineering",
+    "title": "Software Engineering",
+    "category": "Other Technology Skills",
+    "level": "Intermediate",
+    "duration": "10 Weeks",
+    "price": "₦250,000",
+    "short_description": "Master SDLC, clean code, design patterns, automated testing, and system architecture.",
+    "overview": "Master SDLC, clean code, design patterns, automated testing, and system architecture. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/software-engineering.svg",
+    "topics": [
+      "Clean Code & SOLID",
+      "Design Patterns",
+      "Unit & Integration Testing",
+      "Agile & System Design"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Software Engineering Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Software Engineering & Core Architecture",
+          "Clean Code & SOLID",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Design Patterns",
+          "Unit & Integration Testing",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "Agile & System Design",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Software Engineering Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Engr. Daniel Okafor",
+    "instructor_title": "Senior Python & Systems Architect",
+    "total_lessons": 20,
+    "is_programming": false
+  },
+  {
+    "id": "course-55",
+    "slug": "cloud-computing",
+    "title": "Cloud Computing",
+    "category": "Other Technology Skills",
+    "level": "Intermediate",
+    "duration": "8 Weeks",
+    "price": "₦250,000",
+    "short_description": "Deploy and scale cloud infrastructure, containers, serverless APIs, and IAM security policies.",
+    "overview": "Deploy and scale cloud infrastructure, containers, serverless APIs, and IAM security policies. Designed at TECH565 SPHERE SKILLS with guided mentorship, hands-on practical milestones, AI-assisted assessments, and an industry-verified final examination.",
+    "image_url": "/images/courses/cloud-computing.svg",
+    "topics": [
+      "Compute & Storage",
+      "Docker & Containers",
+      "IAM & Networking",
+      "CI/CD Cloud Pipelines"
+    ],
+    "curriculum": [
+      {
+        "module": "Module 1: Cloud Computing Foundations & Environment Setup",
+        "duration": "Week 1 – Week 2",
+        "topics": [
+          "Introduction to Cloud Computing & Core Architecture",
+          "Compute & Storage",
+          "Developer Tooling, Workspace & Best Practices"
+        ]
+      },
+      {
+        "module": "Module 2: Core Workflows & Applied Problem Solving",
+        "duration": "Week 3 – Week 4",
+        "topics": [
+          "Docker & Containers",
+          "IAM & Networking",
+          "Guided Hands-On Lab & Code Review"
+        ]
+      },
+      {
+        "module": "Module 3: Production Patterns, Debugging & Assessments",
+        "duration": "Week 5 – Week 6",
+        "topics": [
+          "CI/CD Cloud Pipelines",
+          "Error Handling, Optimization & Security Essentials",
+          "AI-Assisted Timed Assessment & Instructor Feedback"
+        ]
+      },
+      {
+        "module": "Module 4: Capstone Project & Final Certification Exam",
+        "duration": "Final Milestone",
+        "topics": [
+          "End-to-End Cloud Computing Portfolio Project",
+          "1-on-1 Mentor Capstone Review",
+          "Proctored Final Examination & Certificate Qualification"
+        ]
+      }
+    ],
+    "instructor_name": "Ibrahim Bello",
+    "instructor_title": "Security & Cloud Architect",
+    "total_lessons": 22,
+    "is_programming": false
+  }
+]

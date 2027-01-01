@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06182E"/>
+      <stop offset="65%" stop-color="#0056A6"/>
+      <stop offset="100%" stop-color="#06182E"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="680" height="340" fill="url(#bg)"/>
+  <rect width="680" height="340" fill="url(#grid)"/>
+  <circle cx="610" cy="40" r="140" fill="#00BFEA" fill-opacity="0.12"/>
+  <circle cx="70" cy="310" r="110" fill="#00BFEA" fill-opacity="0.08"/>
+
+  
+        <g transform="translate(495, 65)" opacity="0.95">
+          <line x1="18" y1="25" x2="75" y2="58" stroke="#00BFEA" stroke-width="2"/>
+          <line x1="18" y1="92" x2="75" y2="58" stroke="#00BFEA" stroke-width="2"/>
+          <line x1="75" y1="58" x2="135" y2="32" stroke="#E6F5FC" stroke-width="2"/>
+          <line x1="75" y1="58" x2="135" y2="86" stroke="#E6F5FC" stroke-width="2"/>
+          <circle cx="18" cy="25" r="10" fill="#0056A6" stroke="#FFF" stroke-width="2"/>
+          <circle cx="18" cy="92" r="10" fill="#0056A6" stroke="#FFF" stroke-width="2"/>
+          <circle cx="75" cy="58" r="15" fill="#00BFEA" stroke="#FFF" stroke-width="2.5"/>
+          <circle cx="135" cy="32" r="10" fill="#E6F5FC"/>
+          <circle cx="135" cy="86" r="10" fill="#E6F5FC"/>
+        </g>
+
+  <rect x="36" y="36" width="215" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="48" y="53" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#00BFEA">OTHER TECHNOLOGY SKILLS</text>
+
+  <text x="36" y="122" font-family="Manrope, Inter, Arial, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">Machine Learning</text>
+
+  <rect x="36" y="158" width="395" height="86" rx="12" fill="#051122" fill-opacity="0.68" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="52" y="192" font-family="Consolas, monospace" font-size="13.5" fill="#00BFEA">model.fit(X_train, y_train)</text>
+  <text x="52" y="218" font-family="Consolas, monospace" font-size="13.5" fill="#E2F1FC">f1_score(y_test, preds)</text>
+
+  <text x="36" y="296" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#BAE6FD">TECH565 SPHERE SKILLS • PRACTICAL TRACK</text>
+</svg>

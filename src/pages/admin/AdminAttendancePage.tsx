@@ -39,6 +39,71 @@ export const AdminAttendancePage: React.FC = () => {
   const [ttNotes, setTtNotes] = useState('');
   const [savingTt, setSavingTt] = useState(false);
 
+  // Bulk Recurring Schedule Generator
+  const [bulkStart, setBulkStart] = useState(
+    () => new Date().toISOString().split('T')[0]
+  );
+  const [bulkWeeks, setBulkWeeks] = useState<8 | 12>(8);
+  const [bulkDays, setBulkDays] = useState<number[]>([1, 3, 5]); // Mon, Wed, Fri
+  const [generatingBulk, setGeneratingBulk] = useState(false);
+
+  const toggleBulkDay = (day: number) => {
+    setBulkDays((prev) =>
+      prev.includes(day) ? prev.filter((d) => d !== day) : [...prev, day].sort()
+    );
+  };
+
+  const handleGenerateRecurringSchedule = async () => {
+    if (!selectedEnrollmentId) {
+      toast.error('Select a student enrollment first.');
+      return;
+    }
+    if (!bulkStart || bulkDays.length === 0) {
+      toast.error('Pick a start date and at least one class day.');
+      return;
+    }
+    setGeneratingBulk(true);
+    try {
+      const start = new Date(`${bulkStart}T00:00:00`);
+      const end = new Date(start);
+      end.setDate(start.getDate() + bulkWeeks * 7 - 1);
+      const endIso = end.toISOString().split('T')[0];
+
+      await attendanceService.updateTimetable(selectedEnrollmentId, {
+        timetable_start_date: bulkStart,
+        timetable_end_date: endIso,
+        timetable_notes: `${bulkWeeks} Weeks (${bulkWeeks === 8 ? '2 Months' : '3 Months'}) recurring timetable`,
+      });
+
+      const created: AttendanceItem[] = [];
+      let sessionIndex = 1;
+      for (let offset = 0; offset < bulkWeeks * 7; offset += 1) {
+        const current = new Date(start);
+        current.setDate(start.getDate() + offset);
+        if (!bulkDays.includes(current.getDay())) continue;
+        const weekNum = Math.floor(offset / 7) + 1;
+        const iso = current.toISOString().split('T')[0];
+        const rec = await attendanceService.createSession({
+          enrollment: selectedEnrollmentId,
+          session_date: iso,
+          session_title: `Week ${weekNum} — Session ${sessionIndex}`,
+          status: 'scheduled',
+        });
+        created.push(rec);
+        sessionIndex += 1;
+      }
+
+      setRecords((prev) => [...created, ...prev]);
+      toast.success(
+        `Generated ${created.length} class sessions across ${bulkWeeks} weeks (${bulkStart} to ${endIso}).`
+      );
+    } catch {
+      toast.error('Could not generate recurring timetable.');
+    } finally {
+      setGeneratingBulk(false);
+    }
+  };
+
   useEffect(() => {
     if (!selectedEnrollmentId && enrollments.length > 0) {
       setSelectedEnrollmentId(enrollments[0].id);
@@ -319,6 +384,85 @@ export const AdminAttendancePage: React.FC = () => {
             </button>
           </div>
         </form>
+      </div>
+
+      {/* One-Click Recurring Timetable Generator */}
+      <div className="rounded-2xl border border-brand-border bg-white p-5 shadow-card">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 className="flex items-center gap-2 font-display text-base font-bold text-brand-dark">
+              <CalendarClock className="h-4 w-4 text-brand-primary" />
+              One-Click Recurring Timetable Generator (2 or 3 Months)
+            </h2>
+            <p className="mt-0.5 text-xs text-brand-muted">
+              Automatically save the enrollment window and generate every scheduled session for the selected student.
+            </p>
+          </div>
+        </div>
+        <div className="mt-4 flex flex-wrap items-end gap-4">
+          <div>
+            <label className="block text-xs font-semibold text-brand-dark">
+              Start Date
+            </label>
+            <input
+              type="date"
+              value={bulkStart}
+              onChange={(e) => setBulkStart(e.target.value)}
+              className="mt-1 rounded-xl border border-brand-border px-3 py-2 text-sm"
+            />
+          </div>
+          <div>
+            <label className="block text-xs font-semibold text-brand-dark">
+              Program Window
+            </label>
+            <select
+              value={bulkWeeks}
+              onChange={(e) => setBulkWeeks(Number(e.target.value) as 8 | 12)}
+              className="mt-1 rounded-xl border border-brand-border bg-white px-3 py-2 text-sm"
+            >
+              <option value={8}>8 Weeks (2 Months)</option>
+              <option value={12}>12 Weeks (3 Months)</option>
+            </select>
+          </div>
+          <div>
+            <label className="block text-xs font-semibold text-brand-dark">
+              Class Days
+            </label>
+            <div className="mt-1 flex flex-wrap gap-1.5">
+              {[
+                { label: 'Mon', day: 1 },
+                { label: 'Tue', day: 2 },
+                { label: 'Wed', day: 3 },
+                { label: 'Thu', day: 4 },
+                { label: 'Fri', day: 5 },
+                { label: 'Sat', day: 6 },
+              ].map((d) => (
+                <button
+                  key={d.day}
+                  type="button"
+                  onClick={() => toggleBulkDay(d.day)}
+                  className={`rounded-lg border px-2.5 py-1.5 text-xs font-bold transition ${
+                    bulkDays.includes(d.day)
+                      ? 'border-brand-primary bg-brand-primary text-white'
+                      : 'border-brand-border bg-white text-brand-muted hover:border-brand-primary'
+                  }`}
+                >
+                  {d.label}
+                </button>
+              ))}
+            </div>
+          </div>
+          <button
+            type="button"
+            disabled={generatingBulk || !selectedEnrollmentId}
+            onClick={() => void handleGenerateRecurringSchedule()}
+            className="rounded-xl bg-brand-primary px-5 py-2.5 text-xs font-bold text-white hover:bg-brand-primaryHover disabled:opacity-60"
+          >
+            {generatingBulk
+              ? 'Generating Sessions...'
+              : `Generate ${bulkWeeks}-Week Schedule`}
+          </button>
+        </div>
       </div>
 
       {/* Attendance Table */}

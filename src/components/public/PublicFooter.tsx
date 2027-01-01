@@ -174,18 +174,24 @@ export const PublicFooter: React.FC = () => {
           <p>
             © {new Date().getFullYear()} TECH565 SPHERE SKILLS. All rights reserved.
           </p>
-          <div className="flex items-center gap-5">
+          <div className="flex flex-wrap items-center gap-5">
             <Link to="/login" className="hover:text-white">
               Student Login
-            </Link>
-            <Link to="/register" className="hover:text-white">
-              Enrol Now
             </Link>
             <Link to="/verify-certificate" className="hover:text-white">
               Certificate Registry
             </Link>
             <Link to="/attendance-policy" className="hover:text-white">
               Attendance Policy
+            </Link>
+            <Link to="/terms" className="hover:text-white">
+              Terms
+            </Link>
+            <Link to="/privacy" className="hover:text-white">
+              Privacy
+            </Link>
+            <Link to="/refund-policy" className="hover:text-white">
+              Refund Policy
             </Link>
           </div>
         </div>

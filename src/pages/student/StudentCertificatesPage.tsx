@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { toast } from 'sonner';
 import { usePlatform } from '@/context/PlatformContext';
+import { OnlineCheckoutButtons } from '@/components/common/OnlineCheckoutButtons';
 import { USE_MOCK_API } from '@/services/api';
 import { certificateService, paymentService } from '@/services/endpoints';
 import { CertificateTemplate } from '@/components/common/CertificateTemplate';
@@ -225,6 +226,14 @@ export const StudentCertificatesPage: React.FC = () => {
               above, then upload your payment receipt below. Payments are never
               auto-approved and require Admin verification.
             </p>
+
+            {liveSelected.payment_status !== 'approved' && liveSelected.course_id && (
+              <OnlineCheckoutButtons
+                courseId={liveSelected.course_id}
+                purpose="certificate"
+                label="Or Pay Certificate Fee Online"
+              />
+            )}
 
             {/* Upload or Status Actions */}
             {liveSelected.payment_status === 'approved' ? (

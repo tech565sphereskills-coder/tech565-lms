@@ -19,6 +19,7 @@ import { COURSES } from '@/data/courses';
 import { usePlatform } from '@/context/PlatformContext';
 import { useAuth } from '@/context/AuthContext';
 import { AttendancePolicyCard } from '@/components/common/AttendancePolicyCard';
+import { OnlineCheckoutButtons } from '@/components/common/OnlineCheckoutButtons';
 import { CourseLevel } from '@/types';
 
 export const CourseDetailPage: React.FC = () => {
@@ -255,6 +256,11 @@ export const CourseDetailPage: React.FC = () => {
                           />
                         </label>
                       )}
+                      <OnlineCheckoutButtons
+                        courseId={course.id}
+                        purpose="course"
+                        label="Or Pay Tuition Online"
+                      />
                     </div>
                   )}
 

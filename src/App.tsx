@@ -31,6 +31,21 @@ const AttendancePolicyPage = lazy(() =>
     default: m.AttendancePolicyPage,
   }))
 );
+const TermsOfServicePage = lazy(() =>
+  import('@/pages/public/LegalPolicyPages').then((m) => ({
+    default: m.TermsOfServicePage,
+  }))
+);
+const PrivacyPolicyPage = lazy(() =>
+  import('@/pages/public/LegalPolicyPages').then((m) => ({
+    default: m.PrivacyPolicyPage,
+  }))
+);
+const RefundPolicyPage = lazy(() =>
+  import('@/pages/public/LegalPolicyPages').then((m) => ({
+    default: m.RefundPolicyPage,
+  }))
+);
 const NotFoundPage = lazy(() =>
   import('@/pages/public/NotFoundPage').then((m) => ({
     default: m.NotFoundPage,
@@ -265,6 +280,9 @@ export function App() {
                     path="/attendance-policy"
                     element={<AttendancePolicyPage />}
                   />
+                  <Route path="/terms" element={<TermsOfServicePage />} />
+                  <Route path="/privacy" element={<PrivacyPolicyPage />} />
+                  <Route path="/refund-policy" element={<RefundPolicyPage />} />
                   <Route path="*" element={<NotFoundPage />} />
                 </Route>
 

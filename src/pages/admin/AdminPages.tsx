@@ -379,7 +379,9 @@ export const AdminPaymentVerificationPage: React.FC = () => {
     adminUpdatePaymentStatus,
     adminUpdateTuitionStatus,
   } = usePlatform();
-  const [tab, setTab] = useState<'certificates' | 'tuition' | 'enrollments'>('certificates');
+  const [tab, setTab] = useState<
+    'certificates' | 'tuition' | 'missed_class' | 'enrollments'
+  >('certificates');
   const [certificateFeeInput, setCertificateFeeInput] = useState('0');
   const [livePayments, setLivePayments] = useState<
     Array<Record<string, unknown>>
@@ -390,6 +392,27 @@ export const AdminPaymentVerificationPage: React.FC = () => {
     studentName: string;
   } | null>(null);
   const tuitionList = Object.values(tuitionReceipts);
+  const liveTuitionPayments = livePayments.filter(
+    (p) => String(p.purpose) === 'course'
+  );
+  const liveMissedClassPayments = livePayments.filter(
+    (p) => String(p.purpose) === 'missed_class_fee'
+  );
+
+  const handleRefreshLivePayments = async () => {
+    if (USE_MOCK_API) return;
+    const payments = await paymentService.adminListPayments().catch(() => []);
+    if (Array.isArray(payments)) setLivePayments(payments);
+  };
+
+  const resolveReceiptUrl = (rawUrl: string) => {
+    if (!rawUrl) return '';
+    if (rawUrl.startsWith('http')) return rawUrl;
+    const base = (
+      import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8000/api/v1'
+    ).replace(/\/api\/v1\/?$/, '');
+    return `${base}${rawUrl.startsWith('/') ? '' : '/'}${rawUrl}`;
+  };
 
   useEffect(() => {
     if (USE_MOCK_API) return;
@@ -437,7 +460,7 @@ export const AdminPaymentVerificationPage: React.FC = () => {
           </p>
         </div>
 
-        <div className="flex rounded-xl border border-brand-border bg-white p-1">
+        <div className="flex flex-wrap rounded-xl border border-brand-border bg-white p-1">
           <button
             type="button"
             onClick={() => setTab('certificates')}
@@ -447,7 +470,7 @@ export const AdminPaymentVerificationPage: React.FC = () => {
                 : 'text-brand-muted hover:text-brand-dark'
             }`}
           >
-            Certificate Payments ({certificates.length})
+            Certificate Fees ({certificates.length})
           </button>
           <button
             type="button"
@@ -458,7 +481,18 @@ export const AdminPaymentVerificationPage: React.FC = () => {
                 : 'text-brand-muted hover:text-brand-dark'
             }`}
           >
-            Course Tuition Receipts ({tuitionList.length})
+            Course Tuition ({USE_MOCK_API ? tuitionList.length : liveTuitionPayments.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setTab('missed_class')}
+            className={`rounded-lg px-4 py-2 text-xs font-bold transition ${
+              tab === 'missed_class'
+                ? 'bg-brand-primary text-white'
+                : 'text-brand-muted hover:text-brand-dark'
+            }`}
+          >
+            25% Missed-Class Fees ({liveMissedClassPayments.length})
           </button>
           <button
             type="button"
@@ -728,6 +762,144 @@ export const AdminPaymentVerificationPage: React.FC = () => {
           </tbody>
           </table>
         </div>
+      ) : tab === 'missed_class' || (tab === 'tuition' && !USE_MOCK_API) ? (
+        (() => {
+          const rows =
+            tab === 'missed_class' ? liveMissedClassPayments : liveTuitionPayments;
+          const emptyMsg =
+            tab === 'missed_class'
+              ? 'No 25% missed-class / extension fee payments yet. Marking a class Absent in Attendance automatically generates one here.'
+              : 'No course tuition payments submitted yet. Students can pay or upload transfer receipts from any course detail page.';
+          if (rows.length === 0) {
+            return (
+              <div className="rounded-2xl border border-dashed border-brand-border bg-white p-12 text-center text-sm text-brand-muted">
+                {emptyMsg}
+              </div>
+            );
+          }
+          return (
+            <div className="overflow-x-auto rounded-2xl border border-brand-border bg-white shadow-card">
+              <table className="w-full text-left text-sm">
+                <thead className="border-b border-brand-border bg-brand-light text-xs font-bold uppercase text-brand-muted">
+                  <tr>
+                    <th className="px-5 py-3.5">Student</th>
+                    <th className="px-5 py-3.5">Course</th>
+                    <th className="px-5 py-3.5">Amount</th>
+                    <th className="px-5 py-3.5">Receipt</th>
+                    <th className="px-5 py-3.5">Status</th>
+                    <th className="px-5 py-3.5">Actions</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-brand-border">
+                  {rows.map((p) => {
+                    const pid = String(p.id);
+                    const pStatus = String(p.status ?? 'pending');
+                    const pEmail = String(p.student_email ?? '');
+                    const pCourse = String(p.course_title ?? '');
+                    const receipts = Array.isArray(p.receipts)
+                      ? (p.receipts as Array<Record<string, unknown>>)
+                      : [];
+                    const firstReceipt = receipts[0];
+                    const fullUrl = resolveReceiptUrl(
+                      String(firstReceipt?.receipt_file ?? '')
+                    );
+                    const fname = String(firstReceipt?.original_filename ?? '');
+                    return (
+                      <tr key={pid} className="hover:bg-brand-light/40">
+                        <td className="px-5 py-4 text-xs font-semibold text-brand-dark">
+                          {pEmail}
+                        </td>
+                        <td className="px-5 py-4 text-xs font-bold text-brand-primary">
+                          {pCourse || '—'}
+                        </td>
+                        <td className="px-5 py-4 text-xs font-bold text-brand-dark">
+                          ₦{Number(p.amount ?? 0).toLocaleString()}
+                        </td>
+                        <td className="px-5 py-4 text-xs">
+                          {fullUrl ? (
+                            <button
+                              type="button"
+                              onClick={() =>
+                                setPreviewReceipt({
+                                  url: fullUrl,
+                                  filename: fname || 'Payment Receipt',
+                                  studentName: pEmail,
+                                })
+                              }
+                              className="inline-flex items-center gap-1 rounded-lg bg-brand-tint px-2.5 py-1 text-[11px] font-bold text-brand-primary hover:bg-brand-primary hover:text-white"
+                            >
+                              <Eye className="h-3.5 w-3.5" />
+                              Preview Receipt
+                            </button>
+                          ) : (
+                            <span className="text-brand-muted">
+                              {fname || 'No receipt uploaded'}
+                            </span>
+                          )}
+                        </td>
+                        <td className="px-5 py-4">
+                          <span
+                            className={`rounded-full px-2.5 py-1 text-xs font-bold capitalize ${
+                              pStatus === 'approved'
+                                ? 'bg-emerald-50 text-emerald-700'
+                                : pStatus === 'rejected'
+                                ? 'bg-rose-50 text-rose-700'
+                                : 'bg-amber-50 text-amber-700'
+                            }`}
+                          >
+                            {pStatus.replace(/_/g, ' ')}
+                          </span>
+                        </td>
+                        <td className="px-5 py-4">
+                          <div className="flex items-center gap-2">
+                            <button
+                              type="button"
+                              disabled={pStatus === 'approved' || pStatus !== 'under_review'}
+                              onClick={async () => {
+                                try {
+                                  await certificateService.updatePaymentStatus(pid, 'approved');
+                                  toast.success('Payment approved.');
+                                  await handleRefreshLivePayments();
+                                } catch {
+                                  toast.error('Could not approve payment.');
+                                }
+                              }}
+                              className="inline-flex items-center gap-1 rounded-lg bg-emerald-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-emerald-700 disabled:opacity-40"
+                            >
+                              <CheckCircle2 className="h-3.5 w-3.5" />
+                              Approve
+                            </button>
+                            <button
+                              type="button"
+                              disabled={pStatus === 'approved' || pStatus === 'rejected'}
+                              onClick={async () => {
+                                try {
+                                  await certificateService.updatePaymentStatus(
+                                    pid,
+                                    'rejected',
+                                    'Receipt could not be verified.'
+                                  );
+                                  toast.warning('Payment rejected.');
+                                  await handleRefreshLivePayments();
+                                } catch {
+                                  toast.error('Could not reject payment.');
+                                }
+                              }}
+                              className="inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-3 py-1.5 text-xs font-bold text-rose-700 hover:bg-rose-100 disabled:opacity-40"
+                            >
+                              <XCircle className="h-3.5 w-3.5" />
+                              Reject
+                            </button>
+                          </div>
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          );
+        })()
       ) : tuitionList.length === 0 ? (
         <div className="rounded-2xl border border-dashed border-brand-border bg-white p-12 text-center text-sm text-brand-muted">
           No course tuition receipts uploaded yet. Students can upload transfer
